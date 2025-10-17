@@ -1,0 +1,8 @@
+{
+  "name": "facebook-login",
+  "version": "1.0.0",
+  "description": "Facebook login page",
+  "scripts": {
+    "start": "python server.py"
+  }
+}
